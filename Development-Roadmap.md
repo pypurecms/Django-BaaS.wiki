@@ -6,3 +6,4 @@
 ## by April 24, 2019
 - [ ] do more test on heroku
 - [ ] finish remaining work
+- [ ] start about the CMS
